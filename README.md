@@ -1,14 +1,14 @@
-#  Spam Email Detector using NLP
+# Spam Email Detector using NLP
 
 An end-to-end Machine Learning project that classifies emails as **Spam** or **Ham (Legitimate)** using Natural Language Processing (NLP), TF-IDF Vectorization, and Logistic Regression.
 
 The project includes a Streamlit web application that allows users to enter email text and instantly check whether the email is spam or legitimate.
 
-##  Project Objective
+## Project Objective
 
 The main objective is to build an intelligent email classification system that automatically identifies unwanted or spam emails using machine learning techniques.
 
-##  Features
+## Features
 
 - Email classification into Spam and Ham.
 - Text preprocessing using NLTK.
@@ -20,22 +20,26 @@ The main objective is to build an intelligent email classification system that a
 - Model evaluation using standard classification metrics.
 - Interactive Streamlit web application.
 - Real-time email predictions.
+- Compare multiple machine learning algorithms.
+- Display spam probability percentages.
+- Save email prediction history.
+- Improve the Streamlit interface.
 
-##  Technologies Used
+## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Programming language |
-| Pandas | Dataset handling |
-| NumPy | Numerical operations |
-| NLTK | Natural Language Processing |
-| Scikit-learn | Machine Learning |
-| TF-IDF | Text feature extraction |
-| Logistic Regression | Email classification |
-| Joblib | Saving trained models |
-| Streamlit | Web application |
+| Technology          | Purpose                     |
+| ------------------- | --------------------------- |
+| Python              | Programming language        |
+| Pandas              | Dataset handling            |
+| NumPy               | Numerical operations        |
+| NLTK                | Natural Language Processing |
+| Scikit-learn        | Machine Learning            |
+| TF-IDF              | Text feature extraction     |
+| Logistic Regression | Email classification        |
+| Joblib              | Saving trained models       |
+| Streamlit           | Web application             |
 
-##  Project Structure
+## Project Structure
 
 ```text
 spam-detector/
@@ -57,7 +61,7 @@ spam-detector/
 └── .gitignore
 ```
 
-##  Dataset Information
+## Dataset Information
 
 This project uses the Enron Spam Dataset for training and testing the email classification model.
 
@@ -67,10 +71,10 @@ This project uses the Enron Spam Dataset for training and testing the email clas
 
 **Dataset Distribution:**
 
-| Category | Count | Percentage |
-|---|---:|---:|
-| Spam | 17,171 | 50.93% |
-| Ham | 16,545 | 49.07% |
+| Category |  Count | Percentage |
+| -------- | -----: | ---------: |
+| Spam     | 17,171 |     50.93% |
+| Ham      | 16,545 |     49.07% |
 
 Labels used:
 
@@ -79,20 +83,23 @@ Labels used:
 
 Dataset Source: [Enron Spam Dataset](https://github.com/MWiechmann/enron_spam_data)
 
-##  Project Workflow
+## Project Workflow
 
 ### 1. Data Loading and Exploration
+
 - Loaded the dataset using Pandas.
 - Explored dataset dimensions and column names.
 - Checked missing values.
 - Analysed Spam and Ham distribution.
 
 ### 2. Data Cleaning
+
 - Handled missing subject and message values.
 - Combined email subject and message.
 - Converted categorical labels into numerical values.
 
 ### 3. Text Preprocessing
+
 Applied the following NLP operations:
 
 1. Lowercase conversion.
@@ -102,6 +109,7 @@ Applied the following NLP operations:
 5. Stemming using Porter Stemmer.
 
 ### 4. Feature Extraction
+
 Used TF-IDF Vectorization to convert cleaned email text into numerical features.
 
 - Maximum Features: 5,000
@@ -109,9 +117,11 @@ Used TF-IDF Vectorization to convert cleaned email text into numerical features.
 - Testing Data: 20%
 
 ### 5. Model Training
+
 Trained a Logistic Regression classifier using the TF-IDF features.
 
 ### 6. Model Evaluation
+
 Evaluated the trained model using:
 
 - Accuracy
@@ -121,21 +131,22 @@ Evaluated the trained model using:
 - Confusion Matrix
 
 ### 7. Web Application
+
 Developed an interactive Streamlit application where users can paste email content and receive Spam or Ham predictions.
 
-##  Model Performance
+## Model Performance
 
 The Logistic Regression model achieved approximately **99% accuracy** on the testing dataset.
 
-| Metric | Ham | Spam |
-|---|---:|---:|
+| Metric    |  Ham | Spam |
+| --------- | ---: | ---: |
 | Precision | 1.00 | 0.98 |
-| Recall | 0.98 | 1.00 |
-| F1-Score | 0.99 | 0.99 |
+| Recall    | 0.98 | 1.00 |
+| F1-Score  | 0.99 | 0.99 |
 
 **Note:** These classification report values are rounded to two decimal places.
 
-##  Installation and Execution
+## Installation and Execution
 
 ### Step 1: Clone the Repository
 
@@ -188,29 +199,25 @@ The application will open in your browser, usually at:
 
 Possible results:
 
--  Spam Email Detected
--  Legitimate Email (Ham)
+- Spam Email Detected
+- Legitimate Email (Ham)
 
-##  Future Enhancements
+## Future Enhancements
 
 Planned improvements for the next development phase:
 
-- Compare multiple machine learning algorithms.
-- Display spam probability percentages.
-- Save email prediction history.
-- Improve the Streamlit interface.
 - Deploy the application using Hugging Face Spaces.
 - Add phishing email detection.
 - Support multiple languages.
 - Integrate Gmail API.
 
-##  Author
+## Author
 
 **Ansh Singh**
 
 B.Tech – Computer Science and Engineering (AIML)
 
-##  Acknowledgements
+## Acknowledgements
 
 - Scikit-learn Documentation
 - NLTK Documentation
